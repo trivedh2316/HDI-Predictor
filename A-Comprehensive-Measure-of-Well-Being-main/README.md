@@ -84,9 +84,3 @@ HDI-Predictor
 - HDI Trend Analysis
 - Dashboard
 - AI Recommendations
-
----
-
-## Developed By
-
-Shaik Sameera Kowsar
